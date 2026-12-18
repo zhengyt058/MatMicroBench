@@ -1,0 +1,26 @@
+task	harness	model	overall	success	numerical	spatial	exec_code	sci_conc	cost_usd	time(s)	turn	token
+SEM_temporal_task_10_S03_P01_late	terminus-2	MiniMax-M3	0.5770	1.0000	0.4959	0.5757	1.0000	0.4500		1931.8	77	4799268
+SEM_temporal_task_11_S03_P02_early	terminus-2	MiniMax-M3	0.6666	1.0000	0.5917	0.6365	1.0000	0.6500		382.2	37	940761
+SEM_temporal_task_12_S03_P02_late	terminus-2	MiniMax-M3	0.6079	1.0000	0.5916	0.6391	1.0000	0.3500		662.2	35	1063837
+SEM_temporal_task_13_S04_P01_early	terminus-2	MiniMax-M3	0.6798	1.0000	0.5671	0.6127	1.0000	0.8000		476.9	38	1069443
+SEM_temporal_task_14_S04_P01_late	terminus-2	MiniMax-M3	0.6605	1.0000	0.5777	0.6099	1.0000	0.7000		1010.5	64	2431365
+SEM_temporal_task_15_S04_P02_early	terminus-2	MiniMax-M3	0.6725	1.0000	0.5547	0.6231	1.0000	0.7500		1049.2	66	2918684
+SEM_temporal_task_16_S04_P02_late	terminus-2	MiniMax-M3	0.5832	1.0000	0.5735	0.5371	1.0000	0.5000		512.2	35	1129366
+SEM_temporal_task_17_S05_P01_early	terminus-2	MiniMax-M3	0.6417	1.0000	0.5506	0.6432	1.0000	0.5500		488.1	45	1486809
+SEM_temporal_task_18_S05_P01_late	terminus-2	MiniMax-M3	0.6602	1.0000	0.6255	0.5702	1.0000	0.7500		1799.2	72	3626356
+SEM_temporal_task_19_S05_P02_early	terminus-2	MiniMax-M3	0.6809	1.0000	0.5382	0.7066	1.0000	0.6000		365.2	48	1899809
+SEM_temporal_task_1_S01_P01_early	terminus-2	MiniMax-M3	0.7339	1.0000	0.5228	0.7187	1.0000	0.8500		258.7	35	1093131
+SEM_temporal_task_20_S05_P02_late	terminus-2	MiniMax-M3	0.5422	1.0000	0.6449	0.6265	1.0000	0.0000		2955.2	80	3776820
+SEM_temporal_task_21_S06_P01_early	terminus-2	MiniMax-M3	0.6787	1.0000	0.5018	0.6767	1.0000	0.7000		400.5	40	1117158
+SEM_temporal_task_22_S06_P01_late	terminus-2	MiniMax-M3	0.5831	1.0000	0.6281	0.5950	1.0000	0.3000		382.4	34	812858
+SEM_temporal_task_23_S06_P02_early	terminus-2	MiniMax-M3	0.6290	1.0000	0.5933	0.6407	1.0000	0.4500		377.0	39	1079432
+SEM_temporal_task_24_S06_P02_late	terminus-2	MiniMax-M3	0.6014	1.0000	0.5276	0.5717	1.0000	0.5500		962.1	53	2602917
+SEM_temporal_task_2_S01_P01_late	terminus-2	MiniMax-M3	0.6235	1.0000	0.6905	0.5908	1.0000	0.4500		689.8	57	2925166
+SEM_temporal_task_3_S01_P02_early	terminus-2	MiniMax-M3	0.6440	1.0000	0.5498	0.7481	1.0000	0.3000		476.0	41	1103733
+SEM_temporal_task_4_S01_P02_late	terminus-2	MiniMax-M3	0.6883	1.0000	0.5529	0.6955	1.0000	0.6500		261.8	38	956282
+SEM_temporal_task_5_S02_P01_early	terminus-2	MiniMax-M3	0.6523	1.0000	0.5571	0.5617	1.0000	0.8000		386.0	43	1245960
+SEM_temporal_task_6_S02_P01_late	terminus-2	MiniMax-M3	0.5664	1.0000	0.6242	0.6230	1.0000	0.1500		1331.0	80	4673649
+SEM_temporal_task_7_S02_P02_early	terminus-2	MiniMax-M3	0.6399	1.0000	0.5246	0.6499	1.0000	0.5500		852.5	64	2601174
+SEM_temporal_task_8_S02_P02_late	terminus-2	MiniMax-M3	0.6170	1.0000	0.6879	0.6288	0.8500	0.4000		1938.4	78	4122366
+SEM_temporal_task_9_S03_P01_early	terminus-2	MiniMax-M3	0.6684	1.0000	0.5300	0.6848	1.0000	0.6000		377.0	47	1762881
+average	terminus-2	MiniMax-M3	0.6374	1.0000	0.5751	0.6319	0.9938	0.5354		846.9	52	2134968

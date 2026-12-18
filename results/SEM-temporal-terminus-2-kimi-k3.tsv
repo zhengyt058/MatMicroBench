@@ -1,0 +1,26 @@
+task	harness	model	overall	success	numerical	spatial	exec_code	sci_conc	cost_usd	time(s)	turn	token
+SEM_temporal_task_10_S03_P01_late	terminus-2	kimi-k3	0.6353	1.0000	0.5884	0.5753	1.0000	0.6500		1834.8	18	522877
+SEM_temporal_task_11_S03_P02_early	terminus-2	kimi-k3	0.6173	1.0000	0.5320	0.5817	1.0000	0.6000		1359.2	20	336408
+SEM_temporal_task_12_S03_P02_late	terminus-2	kimi-k3	0.6935	1.0000	0.6621	0.6222	1.0000	0.7500		1930.8	24	631720
+SEM_temporal_task_13_S04_P01_early	terminus-2	kimi-k3	0.5607	1.0000	0.5906	0.4651	1.0000	0.5500		1421.0	16	322474
+SEM_temporal_task_14_S04_P01_late	terminus-2	kimi-k3	0.5432	1.0000	0.6270	0.4556	1.0000	0.4500		1479.2	20	390777
+SEM_temporal_task_15_S04_P02_early	terminus-2	kimi-k3	0.6564	1.0000	0.5295	0.6010	1.0000	0.7500		696.5	11	167169
+SEM_temporal_task_16_S04_P02_late	terminus-2	kimi-k3	0.6069	1.0000	0.6245	0.5439	1.0000	0.5500		2049.6	18	453582
+SEM_temporal_task_17_S05_P01_early	terminus-2	kimi-k3	0.5836	1.0000	0.6031	0.5261	1.0000	0.5000		2423.8	23	923113
+SEM_temporal_task_18_S05_P01_late	terminus-2	kimi-k3	0.6042	1.0000	0.6494	0.5286	1.0000	0.5500		857.2	14	226097
+SEM_temporal_task_19_S05_P02_early	terminus-2	kimi-k3	0.1763	0.0000	0.0000	0.3526	0.0000	0.0000		3614.7	39	1152447
+SEM_temporal_task_1_S01_P01_early	terminus-2	kimi-k3	0.6677	1.0000	0.4473	0.6565	1.0000	0.7500		1290.2	14	335220
+SEM_temporal_task_20_S05_P02_late	terminus-2	kimi-k3	0.6013	1.0000	0.6526	0.5015	1.0000	0.6000		2215.1	16	500297
+SEM_temporal_task_21_S06_P01_early	terminus-2	kimi-k3	0.6486	1.0000	0.5894	0.6215	1.0000	0.6000		1526.8	15	349267
+SEM_temporal_task_22_S06_P01_late	terminus-2	kimi-k3	0.6275	1.0000	0.6441	0.5375	1.0000	0.6500		1665.5	21	539110
+SEM_temporal_task_23_S06_P02_early	terminus-2	kimi-k3	0.6292	1.0000	0.6054	0.5562	1.0000	0.6500		627.6	12	156521
+SEM_temporal_task_24_S06_P02_late	terminus-2	kimi-k3	0.4929	1.0000	0.5443	0.5680	1.0000	0.0000		938.7	14	223901
+SEM_temporal_task_2_S01_P01_late	terminus-2	kimi-k3	0.5950	1.0000	0.8217	0.5012	1.0000	0.4000		2462.4	34	1279142
+SEM_temporal_task_3_S01_P02_early	terminus-2	kimi-k3	0.6638	1.0000	0.4845	0.7338	1.0000	0.5000		1625.3	22	487228
+SEM_temporal_task_4_S01_P02_late	terminus-2	kimi-k3	0.6487	1.0000	0.6365	0.6227	1.0000	0.5500		1751.5	18	454289
+SEM_temporal_task_5_S02_P01_early	terminus-2	kimi-k3	0.6062	1.0000	0.6277	0.5214	1.0000	0.6000		1645.7	25	496508
+SEM_temporal_task_6_S02_P01_late	terminus-2	kimi-k3	0.6140	1.0000	0.6923	0.6110	1.0000	0.3500		1646.4	20	404258
+SEM_temporal_task_7_S02_P02_early	terminus-2	kimi-k3	0.6264	1.0000	0.5911	0.5963	1.0000	0.5500		1324.6	18	371203
+SEM_temporal_task_8_S02_P02_late	terminus-2	kimi-k3	0.6334	1.0000	0.6530	0.5856	1.0000	0.5500		1033.1	13	219922
+SEM_temporal_task_9_S03_P01_early	terminus-2	kimi-k3	0.5938	1.0000	0.5507	0.4673	1.0000	0.7500		1607.7	19	537784
+average	terminus-2	kimi-k3	0.5969	0.9583	0.5811	0.5555	0.9583	0.5354		1626.2	19	478388

@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "sample_id": "SEMSTA_001",
+  "source_id": "7-1_047",
+  "view_type": "surface",
+  "pore": {
+    "distribution": [
+      "细小弥散",
+      "粗大不规则",
+      "团簇状",
+      "连通状"
+    ],
+    "location": [
+      "以不规则的较大气孔形态分布在样品中"
+    ],
+    "source_distribution_text": "细小弥散、粗大不规则、团簇状、连通状",
+    "source_location_text": "以不规则的较大气孔形态分布在样品中"
+  },
+  "crack": {
+    "morphology": [
+      "孤立微裂纹",
+      "网状裂纹",
+      "沿颗粒边界扩展",
+      "沿层片界面扩展"
+    ],
+    "direction": [
+      "无明显优势方向"
+    ],
+    "source_morphology_text": "孤立微裂纹、网状裂纹、沿颗粒边界扩展、沿层片界面扩展",
+    "source_direction_text": "无明显优势方向"
+  },
+  "particle": {
+    "distribution": [
+      "少量弥散"
+    ],
+    "surrounding_defect_enrichment": true,
+    "source_distribution_text": "少量弥散",
+    "source_enrichment_text": "存在"
+  },
+  "defect_relationship": [
+    "孔隙—裂纹连接",
+    "颗粒—孔隙伴生",
+    "颗粒—裂纹伴生"
+  ],
+  "regional_problem": [
+    "组织均匀性较差",
+    "局部致密性不足"
+  ],
+  "high_risk_region": [
+    "大尺寸孔隙区域",
+    "裂纹密集区域",
+    "半熔颗粒聚集区域",
+    "孔隙—裂纹连接区域"
+  ],
+  "source_high_risk_region_text": "大尺寸孔隙区域、裂纹密集区域、半熔颗粒聚集区域、孔隙—裂纹连接区域",
+  "potential_risk": [
+    "裂纹扩展",
+    "局部剥落",
+    "力学性能下降",
+    "服役寿命降低"
+  ],
+  "reference_text": "孔隙主要呈细小弥散、粗大不规则、团簇状、连通状分布，主要集中于以不规则的较大气孔形态分布在样品中。裂纹主要表现为孤立微裂纹、网状裂纹、沿颗粒边界扩展、沿层片界面扩展，整体呈无明显优势方向延伸。半熔颗粒呈少量弥散特征，其周围存在明显的孔隙或裂纹富集现象。不同类型缺陷之间主要表现为孔隙—裂纹连接、颗粒—孔隙伴生、颗粒—裂纹伴生关系。该区域可能存在组织均匀性较差、局部致密性不足等问题。其中，大尺寸孔隙区域、裂纹密集区域、半熔颗粒聚集区域、孔隙—裂纹连接区域可视为潜在高风险区域，可能进一步引起裂纹扩展、局部剥落、力学性能下降、服役寿命降低。",
+  "notes": "",
+  "source_updated_at": "2026-08-21T08:48:38.041Z",
+  "high_risk_region_granularity": "defect_type",
+  "task_definition_revision": "2026-08-25-independent-mask-semantics"
+}

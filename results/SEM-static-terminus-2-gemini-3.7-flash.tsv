@@ -1,0 +1,22 @@
+task	harness	model	overall	success	numerical	spatial	exec_code	sci_conc	cost_usd	time(s)	turn	token
+SEM_static_task_10_SEMSTA_010	terminus-2	gemini-3.7-flash	0.6206	1.0000	0.5868	0.4926	1.0000	0.6667		2372.8	55	2018464
+SEM_static_task_11_SEMSTA_011	terminus-2	gemini-3.7-flash	0.6413	1.0000	0.7096	0.5300	1.0000	0.6444		1511.8	42	1151547
+SEM_static_task_12_SEMSTA_012	terminus-2	gemini-3.7-flash	0.5034	1.0000	0.4769	0.3692	1.0000	0.5333		1029.6	49	1564058
+SEM_static_task_13_SEMSTA_013	terminus-2	gemini-3.7-flash	0.5416	1.0000	0.6073	0.3652	1.0000	0.5778		1833.9	48	1384234
+SEM_static_task_14_SEMSTA_014	terminus-2	gemini-3.7-flash	0.3019	1.0000	0.1734	0.1693	1.0000	0.3333		1958.1	64	2255132
+SEM_static_task_15_SEMSTA_015	terminus-2	gemini-3.7-flash	0.3877	1.0000	0.3718	0.2180	1.0000	0.4222		1419.0	51	1402181
+SEM_static_task_16_SEMSTA_016	terminus-2	gemini-3.7-flash	0.3081	1.0000	0.2820	0.1388	1.0000	0.3333		1545.8	53	1442881
+SEM_static_task_17_SEMSTA_017	terminus-2	gemini-3.7-flash	0.5056	1.0000	0.2254	0.2783	1.0000	0.6889		2003.9	62	2009688
+SEM_static_task_18_SEMSTA_018	terminus-2	gemini-3.7-flash	0.4584	1.0000	0.5630	0.3757	1.0000	0.4000		1822.5	65	1898619
+SEM_static_task_19_SEMSTA_019	terminus-2	gemini-3.7-flash	0.3827	1.0000	0.5514	0.0000	1.0000	0.5111		1093.1	23	924762
+SEM_static_task_1_SEMSTA_001	terminus-2	gemini-3.7-flash	0.6414	1.0000	0.7566	0.3875	1.0000	0.7333		2550.8	61	2494304
+SEM_static_task_20_SEMSTA_020	terminus-2	gemini-3.7-flash	0.5310	1.0000	0.6612	0.3389	1.0000	0.5556		1290.2	55	1501982
+SEM_static_task_2_SEMSTA_002	terminus-2	gemini-3.7-flash	0.4173	1.0000	0.2082	0.3819	1.0000	0.4222		1810.6	43	1745689
+SEM_static_task_3_SEMSTA_003	terminus-2	gemini-3.7-flash	0.5502	1.0000	0.4355	0.4088	1.0000	0.6222		2271.2	47	1404770
+SEM_static_task_4_SEMSTA_004	terminus-2	gemini-3.7-flash	0.5613	1.0000	0.2924	0.4165	1.0000	0.6889		1539.8	46	1530308
+SEM_static_task_5_SEMSTA_005	terminus-2	gemini-3.7-flash	0.5273	1.0000	0.3724	0.3376	1.0000	0.6444		1298.5	63	1840231
+SEM_static_task_6_SEMSTA_006	terminus-2	gemini-3.7-flash	0.5981	1.0000	0.2653	0.4797	1.0000	0.7333		2531.7	57	1625977
+SEM_static_task_7_SEMSTA_007	terminus-2	gemini-3.7-flash	0.4854	1.0000	0.3724	0.2713	1.0000	0.6000		1444.0	38	978593
+SEM_static_task_8_SEMSTA_008	terminus-2	gemini-3.7-flash	0.2380	1.0000	0.3795	0.3365	1.0000	0.0000		1531.3	67	2594116
+SEM_static_task_9_SEMSTA_009	terminus-2	gemini-3.7-flash	0.5793	1.0000	0.7616	0.3486	1.0000	0.6222		3078.9	70	2116451
+average	terminus-2	gemini-3.7-flash	0.4890	1.0000	0.4526	0.3322	1.0000	0.5367		1796.9	53	1694199

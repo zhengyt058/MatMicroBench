@@ -1,0 +1,12 @@
+task	harness	model	overall	success	numerical	spatial	exec_code	sci_conc	cost_usd	time(s)	turn	token
+EBSD_orientation_task_10_EBSDORIENTATION_010	terminus-2	deepseek-v4-pro	0.4557	1.0000	0.4963	0.2374	0.6667	0.5286		1409.8	26	527193
+EBSD_orientation_task_1_EBSDORIENTATION_001	terminus-2	deepseek-v4-pro	0.4258	1.0000	0.5664	0.1979	0.6667	0.4000		1386.0	41	1345824
+EBSD_orientation_task_2_EBSDORIENTATION_002	terminus-2	deepseek-v4-pro	0.4605	1.0000	0.5597	0.2277	0.6667	0.4857		827.9	27	660687
+EBSD_orientation_task_3_EBSDORIENTATION_003	terminus-2	deepseek-v4-pro	0.5015	1.0000	0.4012	0.2545	0.6667	0.7429		860.2	32	676451
+EBSD_orientation_task_4_EBSDORIENTATION_004	terminus-2	deepseek-v4-pro	0.4293	1.0000	0.4388	0.2739	0.6667	0.4857		679.0	17	279294
+EBSD_orientation_task_5_EBSDORIENTATION_005	terminus-2	deepseek-v4-pro	0.4990	1.0000	0.4316	0.4916	0.6667	0.5429		1741.3	26	635092
+EBSD_orientation_task_6_EBSDORIENTATION_006	terminus-2	deepseek-v4-pro	0.5333	1.0000	0.5917	0.2757	0.6667	0.6286		1785.2	40	1188857
+EBSD_orientation_task_7_EBSDORIENTATION_007	terminus-2	deepseek-v4-pro	0.4308	1.0000	0.5697	0.2560	0.6667	0.3714		1080.3	24	543249
+EBSD_orientation_task_8_EBSDORIENTATION_008	terminus-2	deepseek-v4-pro	0.5318	1.0000	0.6965	0.2417	0.6667	0.5429		759.5	24	657611
+EBSD_orientation_task_9_EBSDORIENTATION_009	terminus-2	deepseek-v4-pro	0.4201	1.0000	0.4046	0.2020	0.6667	0.5429		526.7	13	251472
+average	terminus-2	deepseek-v4-pro	0.4688	1.0000	0.5156	0.2658	0.6667	0.5271		1105.6	27	676573

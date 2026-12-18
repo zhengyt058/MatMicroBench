@@ -1,0 +1,26 @@
+task	harness	model	overall	success	numerical	spatial	exec_code	sci_conc	cost_usd	time(s)	turn	token
+SEM_temporal_task_10_S03_P01_late	terminus-2	step-3.5-flash	0.5070	1.0000	0.5963	0.5006	0.9750	0.2000		1017.4	20	566415
+SEM_temporal_task_11_S03_P02_early	terminus-2	step-3.5-flash	0.5135	1.0000	0.6301	0.5749	1.0000	0.0000		2082.5	9	176068
+SEM_temporal_task_12_S03_P02_late	terminus-2	step-3.5-flash	0.4872	1.0000	0.5830	0.5411	0.6000	0.2000		1215.3	21	383052
+SEM_temporal_task_13_S04_P01_early	terminus-2	step-3.5-flash	0.5558	1.0000	0.5342	0.5780	1.0000	0.3000		1315.1	42	776627
+SEM_temporal_task_14_S04_P01_late	terminus-2	step-3.5-flash	0.5087	1.0000	0.5188	0.5699	0.5000	0.3500		1291.8	30	765413
+SEM_temporal_task_15_S04_P02_early	terminus-2	step-3.5-flash	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3618.5	4	31974
+SEM_temporal_task_16_S04_P02_late	terminus-2	step-3.5-flash	0.1760	0.0000	0.0000	0.3519	0.0000	0.0000		3619.8	39	1598370
+SEM_temporal_task_17_S05_P01_early	terminus-2	step-3.5-flash	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3615.0	15	606914
+SEM_temporal_task_18_S05_P01_late	terminus-2	step-3.5-flash	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3615.7	18	299252
+SEM_temporal_task_19_S05_P02_early	terminus-2	step-3.5-flash	0.5312	1.0000	0.2742	0.6328	1.0000	0.3000		389.7	13	197560
+SEM_temporal_task_1_S01_P01_early	terminus-2	step-3.5-flash	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3614.7	4	34018
+SEM_temporal_task_20_S05_P02_late	terminus-2	step-3.5-flash	0.3275	0.0000	0.0000	0.6550	0.0000	0.0000		3621.2	13	192556
+SEM_temporal_task_21_S06_P01_early	terminus-2	step-3.5-flash	0.5378	1.0000	0.5625	0.5805	0.8500	0.2500		1125.2	14	273698
+SEM_temporal_task_22_S06_P01_late	terminus-2	step-3.5-flash	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3618.1	8	140396
+SEM_temporal_task_23_S06_P02_early	terminus-2	step-3.5-flash	0.5388	1.0000	0.4844	0.5839	0.6000	0.4500		1837.1	16	302054
+SEM_temporal_task_24_S06_P02_late	terminus-2	step-3.5-flash	0.5137	1.0000	0.3496	0.4675	1.0000	0.5500		1493.1	19	460356
+SEM_temporal_task_2_S01_P01_late	terminus-2	step-3.5-flash	0.5529	1.0000	0.6277	0.6346	0.6000	0.2500		583.5	26	481532
+SEM_temporal_task_3_S01_P02_early	terminus-2	step-3.5-flash	0.3853	1.0000	0.0616	0.4659	1.0000	0.2000		285.0	16	199664
+SEM_temporal_task_4_S01_P02_late	terminus-2	step-3.5-flash	0.5536	1.0000	0.3114	0.6626	1.0000	0.3000		2952.6	11	196757
+SEM_temporal_task_5_S02_P01_early	terminus-2	step-3.5-flash	0.5692	1.0000	0.5161	0.5520	1.0000	0.4500		1734.0	21	407976
+SEM_temporal_task_6_S02_P01_late	terminus-2	step-3.5-flash	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3616.1	8	103531
+SEM_temporal_task_7_S02_P02_early	terminus-2	step-3.5-flash	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3616.0	17	206972
+SEM_temporal_task_8_S02_P02_late	terminus-2	step-3.5-flash	0.4054	1.0000	0.0000	0.5709	0.6000	0.3000		2999.6	28	724852
+SEM_temporal_task_9_S03_P01_early	terminus-2	step-3.5-flash	0.5200	1.0000	0.3624	0.5550	1.0000	0.3500		1359.4	15	314156
+average	terminus-2	step-3.5-flash	0.3410	0.6250	0.2672	0.3949	0.5302	0.1854		2259.8	18	393340

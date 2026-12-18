@@ -1,0 +1,240 @@
+{
+  "config_version": "tau_config_v1",
+  "status": "frozen_v1_for_current_truth",
+  "formal_release_gate": "expert_verified",
+  "calculated_at": "2026-09-03",
+  "ground_truth_version": "prepared_candidate_v1_expert_verified",
+  "baseline_version": "excel_reconstruction_cv_v1",
+  "development_set_version": "dev_set_v1",
+  "development_set": [
+    "g01-7",
+    "g04-1-30",
+    "g13-1-40",
+    "g15-3-60"
+  ],
+  "elongated_definition": "AR > 3.0 (strict)",
+  "valid_grain_definition": "Excel Major [µm] != -1 plus current-dataset, non-border, valid numeric/center checks",
+  "notes": [
+    "P75 is computed before applying the domain floor.",
+    "Floors prevent zero-error CV metrics from producing a zero/discontinuous tolerance.",
+    "Expert review is complete; rerun baseline and this script if frozen truth changes."
+  ],
+  "metrics": {
+    "grain_count": {
+      "error_type": "relative",
+      "tau": 0.01,
+      "baseline_p75": 0.0,
+      "expert_acceptable_floor": 0.01,
+      "floor_status": "expert_verified",
+      "source": "max(development-set baseline error P75, expert-acceptable floor)",
+      "development_set_version": "dev_set_v1",
+      "calculated_at": "2026-09-03",
+      "development_errors": {
+        "g01-7": 0.0,
+        "g04-1-30": 0.0,
+        "g13-1-40": 0.0,
+        "g15-3-60": 0.0
+      }
+    },
+    "equivalent_diameter_mean_um": {
+      "error_type": "relative",
+      "tau": 0.05,
+      "baseline_p75": 9.461199933212152e-09,
+      "expert_acceptable_floor": 0.05,
+      "floor_status": "expert_verified",
+      "source": "max(development-set baseline error P75, expert-acceptable floor)",
+      "development_set_version": "dev_set_v1",
+      "calculated_at": "2026-09-03",
+      "development_errors": {
+        "g01-7": 0.0,
+        "g04-1-30": 3.7844798792827703e-08,
+        "g13-1-40": 3.1334030201532733e-16,
+        "g15-3-60": 0.0
+      }
+    },
+    "equivalent_diameter_median_um": {
+      "error_type": "relative",
+      "tau": 0.05,
+      "baseline_p75": 3.666814349939661e-17,
+      "expert_acceptable_floor": 0.05,
+      "floor_status": "expert_verified",
+      "source": "max(development-set baseline error P75, expert-acceptable floor)",
+      "development_set_version": "dev_set_v1",
+      "calculated_at": "2026-09-03",
+      "development_errors": {
+        "g01-7": 1.4667257399758644e-16,
+        "g04-1-30": 0.0,
+        "g13-1-40": 0.0,
+        "g15-3-60": 0.0
+      }
+    },
+    "equivalent_diameter_p95_um": {
+      "error_type": "relative",
+      "tau": 0.05,
+      "baseline_p75": 0.0,
+      "expert_acceptable_floor": 0.05,
+      "floor_status": "expert_verified",
+      "source": "max(development-set baseline error P75, expert-acceptable floor)",
+      "development_set_version": "dev_set_v1",
+      "calculated_at": "2026-09-03",
+      "development_errors": {
+        "g01-7": 0.0,
+        "g04-1-30": 0.0,
+        "g13-1-40": 0.0,
+        "g15-3-60": 0.0
+      }
+    },
+    "grain_area_mean_um2": {
+      "error_type": "relative",
+      "tau": 0.05,
+      "baseline_p75": 1.9508205938937e-07,
+      "expert_acceptable_floor": 0.05,
+      "floor_status": "expert_verified",
+      "source": "max(development-set baseline error P75, expert-acceptable floor)",
+      "development_set_version": "dev_set_v1",
+      "calculated_at": "2026-09-03",
+      "development_errors": {
+        "g01-7": 0.0,
+        "g04-1-30": 7.8032823755748e-07,
+        "g13-1-40": 0.0,
+        "g15-3-60": 0.0
+      }
+    },
+    "grain_area_median_um2": {
+      "error_type": "relative",
+      "tau": 0.05,
+      "baseline_p75": 3.0839528461809905e-17,
+      "expert_acceptable_floor": 0.05,
+      "floor_status": "expert_verified",
+      "source": "max(development-set baseline error P75, expert-acceptable floor)",
+      "development_set_version": "dev_set_v1",
+      "calculated_at": "2026-09-03",
+      "development_errors": {
+        "g01-7": 1.2335811384723962e-16,
+        "g04-1-30": 0.0,
+        "g13-1-40": 0.0,
+        "g15-3-60": 0.0
+      }
+    },
+    "grain_area_p95_um2": {
+      "error_type": "relative",
+      "tau": 0.05,
+      "baseline_p75": 0.0,
+      "expert_acceptable_floor": 0.05,
+      "floor_status": "expert_verified",
+      "source": "max(development-set baseline error P75, expert-acceptable floor)",
+      "development_set_version": "dev_set_v1",
+      "calculated_at": "2026-09-03",
+      "development_errors": {
+        "g01-7": 0.0,
+        "g04-1-30": 0.0,
+        "g13-1-40": 0.0,
+        "g15-3-60": 0.0
+      }
+    },
+    "coarse_grain_area_ratio": {
+      "error_type": "absolute",
+      "tau": 0.02,
+      "baseline_p75": 0.0,
+      "expert_acceptable_floor": 0.02,
+      "floor_status": "expert_verified",
+      "source": "max(development-set baseline error P75, expert-acceptable floor)",
+      "development_set_version": "dev_set_v1",
+      "calculated_at": "2026-09-03",
+      "development_errors": {
+        "g01-7": 0.0,
+        "g04-1-30": 0.0,
+        "g13-1-40": 0.0,
+        "g15-3-60": 0.0
+      }
+    },
+    "mean_aspect_ratio": {
+      "error_type": "relative",
+      "tau": 0.11424166092335473,
+      "baseline_p75": 0.11424166092335473,
+      "expert_acceptable_floor": 0.1,
+      "floor_status": "expert_verified",
+      "source": "max(development-set baseline error P75, expert-acceptable floor)",
+      "development_set_version": "dev_set_v1",
+      "calculated_at": "2026-09-03",
+      "development_errors": {
+        "g01-7": 0.10519896854147341,
+        "g04-1-30": 0.07501294466369168,
+        "g13-1-40": 0.10409360435020557,
+        "g15-3-60": 0.1413697380689987
+      }
+    },
+    "elongated_grain_count_ratio": {
+      "error_type": "absolute",
+      "tau": 0.08200093613024662,
+      "baseline_p75": 0.08200093613024662,
+      "expert_acceptable_floor": 0.05,
+      "floor_status": "expert_verified",
+      "source": "max(development-set baseline error P75, expert-acceptable floor)",
+      "development_set_version": "dev_set_v1",
+      "calculated_at": "2026-09-03",
+      "development_errors": {
+        "g01-7": 0.0869171570846537,
+        "g04-1-30": 0.04968553459119497,
+        "g13-1-40": 0.08036219581211093,
+        "g15-3-60": 0.07009345794392524
+      }
+    },
+    "elongated_grain_area_ratio": {
+      "error_type": "absolute",
+      "tau": 0.02,
+      "baseline_p75": 0.014843586524377487,
+      "expert_acceptable_floor": 0.02,
+      "floor_status": "expert_verified",
+      "source": "max(development-set baseline error P75, expert-acceptable floor)",
+      "development_set_version": "dev_set_v1",
+      "calculated_at": "2026-09-03",
+      "development_errors": {
+        "g01-7": 0.010698397005861157,
+        "g04-1-30": 0.00415881983678594,
+        "g13-1-40": 0.015902908558275787,
+        "g15-3-60": 0.01449047917974472
+      }
+    },
+    "dominant_axis_count_ratio": {
+      "error_type": "absolute",
+      "tau": 0.03,
+      "baseline_p75": 0.02911591798023362,
+      "expert_acceptable_floor": 0.03,
+      "floor_status": "expert_verified",
+      "source": "max(development-set baseline error P75, expert-acceptable floor)",
+      "development_set_version": "dev_set_v1",
+      "calculated_at": "2026-09-03",
+      "development_errors": {
+        "g01-7": 0.04345857854232682,
+        "g04-1-30": 0.0006289308176100628,
+        "g13-1-40": 0.024335031126202555,
+        "g15-3-60": 0.007009345794392524
+      }
+    },
+    "dominant_axis_area_ratio": {
+      "error_type": "absolute",
+      "tau": 0.03,
+      "baseline_p75": 0.02271062114286794,
+      "expert_acceptable_floor": 0.03,
+      "floor_status": "expert_verified",
+      "source": "max(development-set baseline error P75, expert-acceptable floor)",
+      "development_set_version": "dev_set_v1",
+      "calculated_at": "2026-09-03",
+      "development_errors": {
+        "g01-7": 0.027214627333134928,
+        "g04-1-30": 0.0023131626688356055,
+        "g13-1-40": 0.0009528346831853551,
+        "g15-3-60": 0.021209285746112277
+      }
+    },
+    "dominant_axis_interval_deg": {
+      "error_type": "categorical",
+      "tau": null,
+      "scoring": "same interval=4, adjacent 30-degree interval=2, other=0; both N/A=4",
+      "source": "任务设计.md B6; no smooth tolerance",
+      "development_set_version": "dev_set_v1",
+      "calculated_at": "2026-09-03"
+    }
+  }
+}

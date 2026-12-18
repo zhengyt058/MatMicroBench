@@ -1,0 +1,49 @@
+{
+  "sample_id": "g01-7",
+  "input_modalities": {
+    "bc": "BC_image.png",
+    "euler": "Euler_image.png",
+    "ipf_x": "IPF-X_image.png",
+    "ipf_y": "IPF-Y_image.png",
+    "ipf_z": "IPF-Z_image.png"
+  },
+  "original_image_size_px": [
+    578,
+    413
+  ],
+  "effective_region": {
+    "crop_box_xyxy_px": [
+      0,
+      0,
+      578,
+      392
+    ],
+    "width_px": 578,
+    "height_px": 392,
+    "caption_height_px_removed": 21
+  },
+  "ebsd_grid": {
+    "width": 289,
+    "height": 196,
+    "step_x_um": 0.15,
+    "step_y_um": 0.15,
+    "pixels_per_grid_point": 2
+  },
+  "coordinate_system": {
+    "origin": "top-left",
+    "x_rightward": true,
+    "y_downward": true,
+    "axis_angle_range_deg": [
+      0,
+      180
+    ],
+    "axis_angle_conversion": "task_angle=(-Excel_Slope) mod 180"
+  },
+  "definitions": {
+    "valid_grain": "In current dataset=true, Border grain=no, and Excel Major [µm] != -1, with valid area and center",
+    "coarse": "valid grain with d strictly greater than sample P95",
+    "elongated": "valid grain with aspect ratio strictly greater than 3.0",
+    "valid_grain_policy": "Excel Major [µm] == -1 is ignored for every statistic and mask; border grains and invalid numeric records are also excluded"
+  },
+  "ground_truth_status": "expert_verified"
+}

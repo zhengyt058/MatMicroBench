@@ -1,0 +1,24 @@
+{
+  "sample_id": "g01-7",
+  "coarse_threshold_p95_um": 0.9869286963719311,
+  "elongated_ar_threshold": 3.0,
+  "grain_count": 2209,
+  "equivalent_diameter_mean_um": 0.47742988248130314,
+  "equivalent_diameter_median_um": 0.37846987830302403,
+  "equivalent_diameter_p95_um": 0.9869286963719311,
+  "coarse_grain_count": 107,
+  "coarse_grain_count_ratio": 0.04843820733363513,
+  "grain_area_mean_um2": 0.24065527387958355,
+  "grain_area_median_um2": 0.1125,
+  "grain_area_p95_um2": 0.765,
+  "coarse_grain_area_ratio": 0.14845349904667748,
+  "mean_aspect_ratio": 2.139158623811679,
+  "elongated_grain_count_ratio": 0.1231326392032594,
+  "elongated_grain_area_ratio": 0.0997810889061507,
+  "dominant_axis_interval_deg": [
+    120,
+    150
+  ],
+  "dominant_axis_count_ratio": 0.29379809868718876,
+  "dominant_axis_area_ratio": 0.2771405595293476
+}

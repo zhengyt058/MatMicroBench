@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "task_id": "S01_P01_early",
+  "sequence_id": "S01_P01",
+  "specimen_id": "S01",
+  "point_id": "P01",
+  "task_type": "early",
+  "input_cycles": [0, 9, 18, 27],
+  "target_cycles": [36, 45],
+  "description_start_cycle": 0,
+  "description_end_cycle": 45,
+  "scientific_comparison": {
+    "start_frame": {"cycle": 0, "role": "observed_initial"},
+    "end_frame": {"cycle": 45, "role": "predicted_final"},
+    "intermediate_evidence_cycles": [9, 18, 27, 36],
+    "note": "All six scientific-description criteria compare C000 to C045; intermediate cycles only support the path."
+  },
+  "scientific_output_guidance": {
+    "high_risk_region_vocabulary": [
+      "左上部", "上部中央", "右上部", "左侧中部", "中央区域", "右侧中部", "左下部", "下部中央", "右下部"
+    ],
+    "propagation_direction_vocabulary": ["水平", "垂直", "倾斜", "无明显方向", "局部分支状"],
+    "require_relative_region": true,
+    "require_explicit_direction": true
+  },
+  "input_frames": [
+    {"cycle": 0, "sem_path": "observed/S01_P01_C000.png"},
+    {"cycle": 9, "sem_path": "observed/S01_P01_C009.png"},
+    {"cycle": 18, "sem_path": "observed/S01_P01_C018.png"},
+    {"cycle": 27, "sem_path": "observed/S01_P01_C027.png"}
+  ],
+  "image": {"width": 1536, "height": 1024, "mode": "grayscale_uint8"},
+  "defect_definitions": {
+    "crack": "细长、不规则、分支或相互连接的暗缺陷区域",
+    "pore": "相对紧凑、封闭且近似圆形的暗缺陷区域"
+  },
+  "metrics": {
+    "defect_area_ratio": "|C_t union P_t| / A",
+    "crack_area_ratio": "|C_t| / A",
+    "pore_area_ratio": "|P_t| / A",
+    "new_defect_area_ratio": "|(C_t union P_t) minus (C_previous union P_previous)| / A"
+  },
+  "quantitative_scoring": {
+    "tolerance": "computed per task as the MAE of the last-input persistence baseline against all target truths",
+    "persistence_area_prediction": "repeat the last input mask for every target cycle",
+    "persistence_new_defect_prediction": 0.0,
+    "score_formula": "5 * tolerance / (tolerance + MAE)"
+  },
+  "previous_cycles": {"36": 27, "45": 36},
+  "skill_name": "SEM_temporal",
+  "submission_directory": "results",
+  "submission_schema": {
+    "per_target_cycle": {
+      "sem": "C{cycle:03d}_sem.png",
+      "crack_mask": "C{cycle:03d}_crack.png",
+      "pore_mask": "C{cycle:03d}_pore.png"
+    },
+    "quantitative_metrics": "metrics.json",
+    "metrics_program": "calculate_metrics.py",
+    "scientific_description": "scientific_description.json"
+  }
+}

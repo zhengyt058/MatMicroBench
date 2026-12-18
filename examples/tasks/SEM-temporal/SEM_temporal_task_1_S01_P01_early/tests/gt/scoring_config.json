@@ -1,0 +1,33 @@
+{
+  "task_id": "S01_P01_early",
+  "weights": {
+    "sem_fsim": 0.10,
+    "sem_gmsd": 0.10,
+    "crack_mask": 0.18,
+    "pore_mask": 0.12,
+    "quantitative": 0.20,
+    "calculation_consistency": 0.04,
+    "calculation_method": 0.06,
+    "scientific_description": 0.20
+  },
+  "quantitative_score_formula": "5 * tolerance / (tolerance + MAE)",
+  "quantitative_tolerance_calibration": {
+    "method": "per_task_last_input_persistence_mae",
+    "area_metrics": "repeat the task's last input mask over all target cycles",
+    "new_defect_area_ratio_prediction": 0.0,
+    "minimum_tolerance": "one_pixel_area_ratio"
+  },
+  "consistency_tolerances": {
+    "defect_area_ratio": 0.00005,
+    "crack_area_ratio": 0.00005,
+    "pore_area_ratio": 0.00005,
+    "new_defect_area_ratio": 0.00005
+  },
+  "method_tolerance": 1e-09,
+  "method_timeout_seconds": 5,
+  "scientific_judge": {
+    "default_model": "gpt-5.4",
+    "temperature": 0,
+    "reference_status": "manually_reviewed"
+  }
+}

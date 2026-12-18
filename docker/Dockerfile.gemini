@@ -1,0 +1,34 @@
+# Bake @google/gemini-cli@0.57.0 into the agents eval image so Harbor can
+# skip the per-trial nvm/npm install (see harbor_agents/gemini_cli.py).
+#
+# Base (wildclawbench-ubuntu:v1.3-rg-noclaw-eval-agents) already has system
+# Node 22 at /usr/bin (same layout as Claude/Codex on that image) — no nvm.
+#
+# Build:
+#   ./docker/build-gemini-image.sh
+
+ARG BASE_IMAGE=wildclawbench-ubuntu:v1.3-rg-noclaw-eval-agents
+FROM ${BASE_IMAGE}
+
+ARG GEMINI_CLI_VERSION=0.57.0
+
+ENV http_proxy= https_proxy= HTTP_PROXY= HTTPS_PROXY=
+
+SHELL ["/bin/bash", "-c"]
+
+RUN set -euo pipefail \
+ && node -v && npm -v \
+ && npm install -g "@google/gemini-cli@${GEMINI_CLI_VERSION}" \
+ && gemini --version \
+ && mkdir -p /root/.gemini \
+ && printf '%s\n' \
+      '{' \
+      '  "experimental": {' \
+      '    "skills": true' \
+      '  }' \
+      '}' \
+      > /root/.gemini/settings.json \
+ && command -v gemini \
+ && ln -sf "$(command -v gemini)" /usr/local/bin/gemini
+
+RUN bash -lc 'command -v gemini && gemini --version && node -v'

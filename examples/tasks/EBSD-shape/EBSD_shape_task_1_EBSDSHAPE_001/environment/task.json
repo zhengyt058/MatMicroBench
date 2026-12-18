@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "task_id": "EBSD-SHAPE-001",
+  "sample_id": "g01-7",
+  "task_type": "static_multimodal_ebsd_grain_shape",
+  "input_modalities": [
+    "BC_image.png",
+    "Euler_image.png",
+    "IPF-X_image.png",
+    "IPF-Y_image.png",
+    "IPF-Z_image.png"
+  ],
+  "metadata_file": "metadata.json",
+  "image_coordinate_system": {
+    "origin": "top-left",
+    "x_rightward": true,
+    "y_downward": true,
+    "axis_angle_range_deg": [
+      0,
+      180
+    ]
+  },
+  "valid_grain_rule": "Use only complete grains for which Excel Major [µm] != -1; the source Excel is not provided to the agent, and the rule is included to define the benchmark target.",
+  "coarse_grain_rule": "valid grain with equivalent diameter strictly greater than the valid-grain P95",
+  "elongated_grain_rule": "valid grain with Aspect Ratio strictly greater than 3.0",
+  "direction_rule": "six half-open 30-degree intervals in [0,180); principal axis is unoriented",
+  "required_outputs": [
+    "coarse_grain_mask.png",
+    "elongated_grain_mask.png",
+    "metrics.json",
+    "calculate_metrics.py",
+    "scientific_description.json"
+  ],
+  "submission_directory": "results"
+}

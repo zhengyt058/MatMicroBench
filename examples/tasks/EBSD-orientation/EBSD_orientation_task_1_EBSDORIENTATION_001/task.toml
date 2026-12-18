@@ -1,0 +1,30 @@
+schema_version = "1.4"
+artifacts = ["/tmp_workspace/results"]
+
+[metadata]
+benchmark = "MatMicroBench"
+source_task_id = "EBSD_orientation_task_1_EBSDORIENTATION_001"
+name = "EBSD Grain Orientation-Difference Analysis (EBSD-ORIENTATION-001)"
+category = "EBSD_orientation"
+modality = "multimodal"
+
+[agent]
+timeout_sec = 1200.0
+
+[verifier]
+environment_mode = "shared"
+timeout_sec = 600.0
+env = { JUDGE_MODEL = "${JUDGE_MODEL:-openai/gpt-5.4}", OPENROUTER_API_KEY = "${OPENROUTER_API_KEY}", OPENROUTER_BASE_URL = "${OPENROUTER_BASE_URL:-https://openrouter.ai/api/v1}" }
+
+[environment]
+docker_image = "matmicrobench-eval:v1.0"
+workdir = "/tmp_workspace"
+network_mode = "public"
+env = { HTTPS_PROXY = "", HTTP_PROXY = "", NO_PROXY = "localhost,127.0.0.1,host.docker.internal", http_proxy = "", https_proxy = "", no_proxy = "localhost,127.0.0.1,host.docker.internal" }
+skills_dir = "/tmp_workspace/.matmicro/skills"
+
+[environment.healthcheck]
+command = "bash /tmp_workspace/.matmicro/run-warmup.sh"
+timeout_sec = 1200.0
+interval_sec = 1.0
+retries = 1

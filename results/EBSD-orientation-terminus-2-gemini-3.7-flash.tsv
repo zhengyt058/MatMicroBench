@@ -1,0 +1,12 @@
+task	harness	model	overall	success	numerical	spatial	exec_code	sci_conc	cost_usd	time(s)	turn	token
+EBSD_orientation_task_10_EBSDORIENTATION_010	terminus-2	gemini-3.7-flash	0.3790	1.0000	0.4761	0.3432	0.6667	0.2571		348.0	37	852456
+EBSD_orientation_task_1_EBSDORIENTATION_001	terminus-2	gemini-3.7-flash	0.4937	1.0000	0.5495	0.3391	0.6667	0.5143		356.7	42	998542
+EBSD_orientation_task_2_EBSDORIENTATION_002	terminus-2	gemini-3.7-flash	0.4939	1.0000	0.4190	0.3218	0.6667	0.6571		505.4	54	1659499
+EBSD_orientation_task_3_EBSDORIENTATION_003	terminus-2	gemini-3.7-flash	0.2672	1.0000	0.4694	0.2620	0.6667	0.0000		438.0	52	1286671
+EBSD_orientation_task_4_EBSDORIENTATION_004	terminus-2	gemini-3.7-flash	0.3670	1.0000	0.3777	0.3948	0.6667	0.2857		186.5	20	327971
+EBSD_orientation_task_5_EBSDORIENTATION_005	terminus-2	gemini-3.7-flash	0.2423	1.0000	0.4008	0.2584	0.6667	0.0000		313.2	30	630102
+EBSD_orientation_task_6_EBSDORIENTATION_006	terminus-2	gemini-3.7-flash	0.3987	1.0000	0.4397	0.2700	0.6667	0.4000		325.2	29	611435
+EBSD_orientation_task_7_EBSDORIENTATION_007	terminus-2	gemini-3.7-flash	0.4348	1.0000	0.5799	0.2161	0.6667	0.4000		550.0	57	1428523
+EBSD_orientation_task_8_EBSDORIENTATION_008	terminus-2	gemini-3.7-flash	0.3729	1.0000	0.5739	0.5502	0.6667	0.0000		467.5	54	1665323
+EBSD_orientation_task_9_EBSDORIENTATION_009	terminus-2	gemini-3.7-flash	0.5145	1.0000	0.4472	0.4915	0.6667	0.5714		302.4	31	629432
+average	terminus-2	gemini-3.7-flash	0.3964	1.0000	0.4733	0.3447	0.6667	0.3086		379.3	41	1008995

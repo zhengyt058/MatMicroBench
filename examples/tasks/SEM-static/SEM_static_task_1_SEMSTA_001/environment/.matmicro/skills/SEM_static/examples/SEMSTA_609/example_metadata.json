@@ -1,0 +1,15 @@
+{
+  "sample_id": "SEMSTA_609",
+  "view_type": "interface",
+  "valid_image_size": [
+    1536,
+    1024
+  ],
+  "pore_area_ratio": 0.23411432902018228,
+  "crack_area_ratio": 0.0403448740641276,
+  "particle_area_ratio": 0.08182970682779948,
+  "selection_rationale": "与第一个示例视角不同，且孔隙与半熔颗粒邻近/交叠区域较多，用于展示复杂多类缺陷关系。",
+  "identification_note": "三张人工真值掩膜分别给出孔隙、裂纹和半熔颗粒。掩膜尺寸为有效 SEM 成像区域，对应原图左上角 [0:H_mask, 0:W_mask]；底部标尺与仪器信息不参与面积计算。",
+  "mask_semantics": "三类掩膜按各自语义独立标注和统计，复合缺陷区域允许像素重叠。",
+  "task_definition_revision": "2026-08-25-independent-mask-semantics"
+}

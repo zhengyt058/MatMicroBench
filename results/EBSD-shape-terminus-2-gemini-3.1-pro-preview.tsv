@@ -1,0 +1,12 @@
+task	harness	model	overall	success	numerical	spatial	exec_code	sci_conc	cost_usd	time(s)	turn	token
+EBSD_shape_task_10_EBSDSHAPE_010	terminus-2	gemini-3.1-pro-preview	0.2708	1.0000	0.1489	0.3695	0.6667	0.2571		681.7	12	246292
+EBSD_shape_task_1_EBSDSHAPE_001	terminus-2	gemini-3.1-pro-preview	0.2599	1.0000	0.2029	0.3286	0.6667	0.2000		487.0	15	239098
+EBSD_shape_task_2_EBSDSHAPE_002	terminus-2	gemini-3.1-pro-preview	0.4623	1.0000	0.3453	0.4227	1.0000	0.5143		445.3	18	286173
+EBSD_shape_task_3_EBSDSHAPE_003	terminus-2	gemini-3.1-pro-preview	0.3327	1.0000	0.3472	0.2550	1.0000	0.2571		254.1	8	101026
+EBSD_shape_task_4_EBSDSHAPE_004	terminus-2	gemini-3.1-pro-preview	0.3951	1.0000	0.2401	0.4420	0.6667	0.4714		367.5	9	109125
+EBSD_shape_task_5_EBSDSHAPE_005	terminus-2	gemini-3.1-pro-preview	0.5282	1.0000	0.4518	0.4169	1.0000	0.6000		430.2	19	355781
+EBSD_shape_task_6_EBSDSHAPE_006	terminus-2	gemini-3.1-pro-preview	0.3111	1.0000	0.2762	0.3099	1.0000	0.2286		414.2	15	202185
+EBSD_shape_task_7_EBSDSHAPE_007	terminus-2	gemini-3.1-pro-preview	0.3890	1.0000	0.2206	0.2991	1.0000	0.5143		552.3	12	196108
+EBSD_shape_task_8_EBSDSHAPE_008	terminus-2	gemini-3.1-pro-preview	0.2532	1.0000	0.1943	0.1882	1.0000	0.2286		310.4	10	140978
+EBSD_shape_task_9_EBSDSHAPE_009	terminus-2	gemini-3.1-pro-preview	0.4161	1.0000	0.1754	0.4780	1.0000	0.5143		328.3	16	277462
+average	terminus-2	gemini-3.1-pro-preview	0.3618	1.0000	0.2603	0.3510	0.9000	0.3786		427.1	13	215423

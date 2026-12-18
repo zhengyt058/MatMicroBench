@@ -1,0 +1,15 @@
+{
+  "sample_id": "SEMSTA_001",
+  "view_type": "surface",
+  "sem_image": "sem_image.jpg",
+  "mask_policy": "independent_masks_overlap_allowed",
+  "task": "Identify the valid SEM field; independently segment pore, crack, and semi-molten particle; calculate area ratios; provide scientific analysis.",
+  "required_outputs": [
+    "pore_mask.png",
+    "crack_mask.png",
+    "semi_molten_particle_mask.png",
+    "metrics.json",
+    "calculate_metrics.py",
+    "scientific_analysis.json"
+  ]
+}

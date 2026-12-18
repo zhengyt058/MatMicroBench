@@ -1,0 +1,26 @@
+task	harness	model	overall	success	numerical	spatial	exec_code	sci_conc	cost_usd	time(s)	turn	token
+SEM_temporal_task_10_S03_P01_late	terminus-2	gemini-3.7-flash	0.6036	1.0000	0.5365	0.5726	1.0000	0.5500		885.8	56	1757767
+SEM_temporal_task_11_S03_P02_early	terminus-2	gemini-3.7-flash	0.7020	1.0000	0.5648	0.6980	1.0000	0.7000		569.9	29	687136
+SEM_temporal_task_12_S03_P02_late	terminus-2	gemini-3.7-flash	0.6633	1.0000	0.6453	0.6284	1.0000	0.6000		711.7	45	1302705
+SEM_temporal_task_13_S04_P01_early	terminus-2	gemini-3.7-flash	0.6027	1.0000	0.5576	0.6223	1.0000	0.4000		570.4	32	700122
+SEM_temporal_task_14_S04_P01_late	terminus-2	gemini-3.7-flash	0.6384	1.0000	0.5574	0.5939	1.0000	0.6500		747.0	44	926853
+SEM_temporal_task_15_S04_P02_early	terminus-2	gemini-3.7-flash	0.6916	1.0000	0.6128	0.6380	1.0000	0.7500		393.1	34	726235
+SEM_temporal_task_16_S04_P02_late	terminus-2	gemini-3.7-flash	0.5818	1.0000	0.5907	0.6073	1.0000	0.3000		642.6	25	516173
+SEM_temporal_task_17_S05_P01_early	terminus-2	gemini-3.7-flash	0.6219	1.0000	0.5983	0.6045	1.0000	0.5000		361.3	26	469084
+SEM_temporal_task_18_S05_P01_late	terminus-2	gemini-3.7-flash	0.5932	1.0000	0.6232	0.5770	1.0000	0.4000		531.9	27	653664
+SEM_temporal_task_19_S05_P02_early	terminus-2	gemini-3.7-flash	0.6634	1.0000	0.6567	0.7242	1.0000	0.3500		587.6	34	946109
+SEM_temporal_task_1_S01_P01_early	terminus-2	gemini-3.7-flash	0.6475	1.0000	0.5296	0.7231	1.0000	0.4000		430.0	26	478382
+SEM_temporal_task_20_S05_P02_late	terminus-2	gemini-3.7-flash	0.7444	1.0000	0.8148	0.7230	1.0000	0.6000		570.6	23	457146
+SEM_temporal_task_21_S06_P01_early	terminus-2	gemini-3.7-flash	0.6332	1.0000	0.6158	0.6600	1.0000	0.4000		676.2	18	763465
+SEM_temporal_task_22_S06_P01_late	terminus-2	gemini-3.7-flash	0.6061	1.0000	0.5819	0.5995	1.0000	0.4500		788.8	50	1309569
+SEM_temporal_task_23_S06_P02_early	terminus-2	gemini-3.7-flash	0.5696	1.0000	0.5477	0.5802	1.0000	0.3500		377.1	27	549992
+SEM_temporal_task_24_S06_P02_late	terminus-2	gemini-3.7-flash	0.6305	1.0000	0.5666	0.5743	1.0000	0.6500		917.0	52	1777985
+SEM_temporal_task_2_S01_P01_late	terminus-2	gemini-3.7-flash	0.6764	1.0000	0.7648	0.6470	1.0000	0.5000		1022.4	45	1794554
+SEM_temporal_task_3_S01_P02_early	terminus-2	gemini-3.7-flash	0.5907	1.0000	0.3800	0.6694	1.0000	0.4000		374.9	31	725614
+SEM_temporal_task_4_S01_P02_late	terminus-2	gemini-3.7-flash	0.7042	1.0000	0.5538	0.7268	1.0000	0.6500		432.5	26	661162
+SEM_temporal_task_5_S02_P01_early	terminus-2	gemini-3.7-flash	0.6289	1.0000	0.6087	0.5343	1.0000	0.7000		319.8	23	511391
+SEM_temporal_task_6_S02_P01_late	terminus-2	gemini-3.7-flash	0.5988	1.0000	0.6112	0.6331	1.0000	0.3000		543.6	33	760776
+SEM_temporal_task_7_S02_P02_early	terminus-2	gemini-3.7-flash	0.5982	1.0000	0.6445	0.5585	1.0000	0.4500		338.8	26	457353
+SEM_temporal_task_8_S02_P02_late	terminus-2	gemini-3.7-flash	0.5817	1.0000	0.4272	0.6125	1.0000	0.4500		461.6	29	552340
+SEM_temporal_task_9_S03_P01_early	terminus-2	gemini-3.7-flash	0.6718	1.0000	0.6053	0.6615	1.0000	0.6000		302.3	26	575439
+average	terminus-2	gemini-3.7-flash	0.6352	1.0000	0.5915	0.6321	1.0000	0.5042		564.9	33	835876

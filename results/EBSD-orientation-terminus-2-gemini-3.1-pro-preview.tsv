@@ -1,0 +1,12 @@
+task	harness	model	overall	success	numerical	spatial	exec_code	sci_conc	cost_usd	time(s)	turn	token
+EBSD_orientation_task_10_EBSDORIENTATION_010	terminus-2	gemini-3.1-pro-preview	0.4558	1.0000	0.4369	0.3037	0.6667	0.5429		194.3	6	61810
+EBSD_orientation_task_1_EBSDORIENTATION_001	terminus-2	gemini-3.1-pro-preview	0.5569	1.0000	0.5986	0.3435	0.6667	0.6429		215.4	10	142411
+EBSD_orientation_task_2_EBSDORIENTATION_002	terminus-2	gemini-3.1-pro-preview	0.4969	1.0000	0.5555	0.3018	0.6667	0.5429		169.9	9	103886
+EBSD_orientation_task_3_EBSDORIENTATION_003	terminus-2	gemini-3.1-pro-preview	0.4974	1.0000	0.6611	0.3166	0.6667	0.4286		198.9	10	113329
+EBSD_orientation_task_4_EBSDORIENTATION_004	terminus-2	gemini-3.1-pro-preview	0.3986	1.0000	0.3934	0.2121	0.6667	0.4857		315.7	13	159684
+EBSD_orientation_task_5_EBSDORIENTATION_005	terminus-2	gemini-3.1-pro-preview	0.3946	1.0000	0.4021	0.3495	0.6667	0.3714		344.6	13	186113
+EBSD_orientation_task_6_EBSDORIENTATION_006	terminus-2	gemini-3.1-pro-preview	0.2886	1.0000	0.4606	0.3642	0.6667	0.0000		284.3	11	140403
+EBSD_orientation_task_7_EBSDORIENTATION_007	terminus-2	gemini-3.1-pro-preview	0.4493	1.0000	0.5608	0.3458	0.6667	0.3714		307.3	14	213883
+EBSD_orientation_task_8_EBSDORIENTATION_008	terminus-2	gemini-3.1-pro-preview	0.5617	1.0000	0.5886	0.2738	0.6667	0.7143		335.3	14	181255
+EBSD_orientation_task_9_EBSDORIENTATION_009	terminus-2	gemini-3.1-pro-preview	0.4758	1.0000	0.4386	0.2596	0.6667	0.6286		373.1	14	178554
+average	terminus-2	gemini-3.1-pro-preview	0.4576	1.0000	0.5096	0.3070	0.6667	0.4729		273.9	11	148133

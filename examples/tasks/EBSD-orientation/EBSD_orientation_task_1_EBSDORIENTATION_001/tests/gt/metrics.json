@@ -1,0 +1,17 @@
+{
+  "sample_id": "g01-7",
+  "grain_count": 2209,
+  "high_grain_count": 111,
+  "high_grain_count_ratio": 0.05024898143956542,
+  "high_grain_area_ratio": 0.08994774380340372,
+  "elevated_grain_count": 556,
+  "elevated_grain_count_ratio": 0.25169760072430963,
+  "elevated_grain_area_ratio": 0.2027752277381541,
+  "gos_mean_deg": 0.6666772295156179,
+  "gos_median_deg": 0.59,
+  "gos_p75_deg": 0.81,
+  "gos_p95_deg": 1.395999999999999,
+  "gos_max_deg": 2.98,
+  "effective_region_pixels": 226576,
+  "high_is_subset_of_elevated": true
+}

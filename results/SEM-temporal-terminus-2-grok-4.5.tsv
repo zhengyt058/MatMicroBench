@@ -1,0 +1,26 @@
+task	harness	model	overall	success	numerical	spatial	exec_code	sci_conc	cost_usd	time(s)	turn	token
+SEM_temporal_task_10_S03_P01_late	terminus-2	grok-4.5	0.6040	1.0000	0.5342	0.5744	1.0000	0.5500		753.3	24	559725
+SEM_temporal_task_11_S03_P02_early	terminus-2	grok-4.5	0.6047	1.0000	0.5237	0.6399	1.0000	0.4000		352.2	15	258092
+SEM_temporal_task_12_S03_P02_late	terminus-2	grok-4.5	0.6456	1.0000	0.6251	0.6211	1.0000	0.5500		956.2	27	778273
+SEM_temporal_task_13_S04_P01_early	terminus-2	grok-4.5	0.6868	1.0000	0.5599	0.6297	1.0000	0.8000		606.5	21	524282
+SEM_temporal_task_14_S04_P01_late	terminus-2	grok-4.5	0.6160	1.0000	0.5965	0.5733	1.0000	0.5500		1173.6	26	756259
+SEM_temporal_task_15_S04_P02_early	terminus-2	grok-4.5	0.6338	1.0000	0.5677	0.5405	1.0000	0.7500		382.2	13	225408
+SEM_temporal_task_16_S04_P02_late	terminus-2	grok-4.5	0.6114	1.0000	0.6314	0.5903	1.0000	0.4500		2235.4	47	2233830
+SEM_temporal_task_17_S05_P01_early	terminus-2	grok-4.5	0.6320	1.0000	0.5348	0.6300	1.0000	0.5500		497.4	22	529972
+SEM_temporal_task_18_S05_P01_late	terminus-2	grok-4.5	0.6161	1.0000	0.6055	0.5701	1.0000	0.5500		1663.4	35	1210179
+SEM_temporal_task_19_S05_P02_early	terminus-2	grok-4.5	0.6798	1.0000	0.6254	0.7494	1.0000	0.4000		436.6	13	238784
+SEM_temporal_task_1_S01_P01_early	terminus-2	grok-4.5	0.6817	1.0000	0.3761	0.6930	1.0000	0.8000		420.1	18	379536
+SEM_temporal_task_20_S05_P02_late	terminus-2	grok-4.5	0.6969	1.0000	0.6500	0.7139	1.0000	0.5500		445.2	15	268124
+SEM_temporal_task_21_S06_P01_early	terminus-2	grok-4.5	0.6668	1.0000	0.5832	0.6804	1.0000	0.5500		508.6	17	426098
+SEM_temporal_task_22_S06_P01_late	terminus-2	grok-4.5	0.6053	1.0000	0.5504	0.5905	1.0000	0.5000		1598.1	29	832784
+SEM_temporal_task_23_S06_P02_early	terminus-2	grok-4.5	0.6590	1.0000	0.5587	0.6545	1.0000	0.6000		788.9	19	530296
+SEM_temporal_task_24_S06_P02_late	terminus-2	grok-4.5	0.6594	1.0000	0.6655	0.5726	1.0000	0.7000		555.3	18	390690
+SEM_temporal_task_2_S01_P01_late	terminus-2	grok-4.5	0.5991	1.0000	0.5224	0.6292	1.0000	0.4000		656.6	27	592847
+SEM_temporal_task_3_S01_P02_early	terminus-2	grok-4.5	0.5603	1.0000	0.3293	0.7089	1.0000	0.2000		743.5	18	593934
+SEM_temporal_task_4_S01_P02_late	terminus-2	grok-4.5	0.6975	1.0000	0.5503	0.7150	1.0000	0.6500		730.5	19	429749
+SEM_temporal_task_5_S02_P01_early	terminus-2	grok-4.5	0.6425	1.0000	0.5379	0.5499	1.0000	0.8000		404.1	17	333699
+SEM_temporal_task_6_S02_P01_late	terminus-2	grok-4.5	0.6492	1.0000	0.6658	0.6520	1.0000	0.4500		868.7	22	453852
+SEM_temporal_task_7_S02_P02_early	terminus-2	grok-4.5	0.6439	1.0000	0.6285	0.6364	1.0000	0.5000		372.7	12	188586
+SEM_temporal_task_8_S02_P02_late	terminus-2	grok-4.5	0.6748	1.0000	0.7453	0.6515	1.0000	0.5000		1084.9	30	1024316
+SEM_temporal_task_9_S03_P01_early	terminus-2	grok-4.5	0.6361	1.0000	0.5331	0.6790	1.0000	0.4500		913.4	21	612935
+average	terminus-2	grok-4.5	0.6418	1.0000	0.5709	0.6352	1.0000	0.5500		797.8	22	598844

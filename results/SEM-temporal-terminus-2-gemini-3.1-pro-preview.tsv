@@ -1,0 +1,26 @@
+task	harness	model	overall	success	numerical	spatial	exec_code	sci_conc	cost_usd	time(s)	turn	token
+SEM_temporal_task_10_S03_P01_late	terminus-2	gemini-3.1-pro-preview	0.4502	1.0000	0.4728	0.3912	1.0000	0.3000		203.8	8	102551
+SEM_temporal_task_11_S03_P02_early	terminus-2	gemini-3.1-pro-preview	0.6067	1.0000	0.5616	0.6888	1.0000	0.2500		163.9	5	50652
+SEM_temporal_task_12_S03_P02_late	terminus-2	gemini-3.1-pro-preview	0.5517	1.0000	0.5060	0.6210	1.0000	0.2000		203.0	7	79859
+SEM_temporal_task_13_S04_P01_early	terminus-2	gemini-3.1-pro-preview	0.5969	1.0000	0.6553	0.6117	1.0000	0.3000		242.0	7	78817
+SEM_temporal_task_14_S04_P01_late	terminus-2	gemini-3.1-pro-preview	0.5383	1.0000	0.5359	0.5822	1.0000	0.2000		218.3	9	93818
+SEM_temporal_task_15_S04_P02_early	terminus-2	gemini-3.1-pro-preview	0.6140	1.0000	0.6879	0.6128	1.0000	0.3500		186.4	7	81766
+SEM_temporal_task_16_S04_P02_late	terminus-2	gemini-3.1-pro-preview	0.5405	1.0000	0.5550	0.5590	1.0000	0.2500		227.6	7	71336
+SEM_temporal_task_17_S05_P01_early	terminus-2	gemini-3.1-pro-preview	0.5879	1.0000	0.5898	0.6399	1.0000	0.2500		198.2	7	58745
+SEM_temporal_task_18_S05_P01_late	terminus-2	gemini-3.1-pro-preview	0.5241	1.0000	0.5084	0.5649	1.0000	0.2000		155.1	6	65854
+SEM_temporal_task_19_S05_P02_early	terminus-2	gemini-3.1-pro-preview	0.5983	1.0000	0.5422	0.6397	1.0000	0.3500		226.1	7	77698
+SEM_temporal_task_1_S01_P01_early	terminus-2	gemini-3.1-pro-preview	0.6718	1.0000	0.5560	0.7813	1.0000	0.3500		181.4	8	90349
+SEM_temporal_task_20_S05_P02_late	terminus-2	gemini-3.1-pro-preview	0.6815	1.0000	0.7694	0.7151	1.0000	0.3500		189.7	6	63038
+SEM_temporal_task_21_S06_P01_early	terminus-2	gemini-3.1-pro-preview	0.5680	1.0000	0.5524	0.6151	1.0000	0.2500		198.0	6	62457
+SEM_temporal_task_22_S06_P01_late	terminus-2	gemini-3.1-pro-preview	0.5456	1.0000	0.5037	0.5898	1.0000	0.2500		212.4	6	71440
+SEM_temporal_task_23_S06_P02_early	terminus-2	gemini-3.1-pro-preview	0.5799	1.0000	0.4712	0.6114	1.0000	0.4000		204.2	8	82025
+SEM_temporal_task_24_S06_P02_late	terminus-2	gemini-3.1-pro-preview	0.4879	1.0000	0.3510	0.4754	1.0000	0.4000		492.0	13	244227
+SEM_temporal_task_2_S01_P01_late	terminus-2	gemini-3.1-pro-preview	0.5577	1.0000	0.4434	0.6381	1.0000	0.2500		286.8	12	136709
+SEM_temporal_task_3_S01_P02_early	terminus-2	gemini-3.1-pro-preview	0.5700	1.0000	0.3926	0.7229	1.0000	0.1500		386.6	7	77509
+SEM_temporal_task_4_S01_P02_late	terminus-2	gemini-3.1-pro-preview	0.6343	1.0000	0.5665	0.7620	1.0000	0.2000		220.6	5	53256
+SEM_temporal_task_5_S02_P01_early	terminus-2	gemini-3.1-pro-preview	0.5345	1.0000	0.5347	0.5550	1.0000	0.2500		243.7	6	65419
+SEM_temporal_task_6_S02_P01_late	terminus-2	gemini-3.1-pro-preview	0.5626	1.0000	0.5545	0.6434	1.0000	0.1500		269.1	8	113226
+SEM_temporal_task_7_S02_P02_early	terminus-2	gemini-3.1-pro-preview	0.6338	1.0000	0.6642	0.6820	1.0000	0.3000		210.5	6	65697
+SEM_temporal_task_8_S02_P02_late	terminus-2	gemini-3.1-pro-preview	0.5610	1.0000	0.5223	0.6331	1.0000	0.2000		146.5	5	49562
+SEM_temporal_task_9_S03_P01_early	terminus-2	gemini-3.1-pro-preview	0.6249	1.0000	0.4998	0.6698	1.0000	0.4500		188.2	7	70815
+average	terminus-2	gemini-3.1-pro-preview	0.5759	1.0000	0.5415	0.6252	1.0000	0.2750		227.2	7	83618

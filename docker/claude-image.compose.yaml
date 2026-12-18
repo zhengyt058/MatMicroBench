@@ -1,0 +1,6 @@
+# Harbor --extra-docker-compose overlay for Claude Code eval.
+# Shared task.toml stays on wildclawbench-ubuntu:v1.3-rg-noclaw-eval so
+# terminus-2 / OpenCode keep the default eval image.
+services:
+  main:
+    image: wildclawbench-ubuntu:v1.3-rg-noclaw-eval-agents

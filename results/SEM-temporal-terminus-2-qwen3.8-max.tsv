@@ -1,0 +1,26 @@
+task	harness	model	overall	success	numerical	spatial	exec_code	sci_conc	cost_usd	time(s)	turn	token
+SEM_temporal_task_10_S03_P01_late	terminus-2	qwen3.8-max	0.0600	0.0000	0.0000	0.0000	0.6000	0.0000		3616.2	33	1182138
+SEM_temporal_task_11_S03_P02_early	terminus-2	qwen3.8-max	0.5848	1.0000	0.5463	0.5511	1.0000	0.5000		2870.4	28	1256249
+SEM_temporal_task_12_S03_P02_late	terminus-2	qwen3.8-max	0.3813	0.0000	0.5455	0.4644	0.4000	0.0000		3616.6	42	2176722
+SEM_temporal_task_13_S04_P01_early	terminus-2	qwen3.8-max	0.5611	1.0000	0.6176	0.4552	1.0000	0.5500		3283.5	32	1180474
+SEM_temporal_task_14_S04_P01_late	terminus-2	qwen3.8-max	0.0920	0.0000	0.0000	0.1840	0.0000	0.0000		3616.9	30	1522805
+SEM_temporal_task_15_S04_P02_early	terminus-2	qwen3.8-max	0.6976	1.0000	0.5552	0.6532	1.0000	0.8000		2170.4	23	693020
+SEM_temporal_task_16_S04_P02_late	terminus-2	qwen3.8-max	0.6040	1.0000	0.5795	0.5762	1.0000	0.5000		3119.6	38	2082219
+SEM_temporal_task_17_S05_P01_early	terminus-2	qwen3.8-max	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3614.1	27	1176435
+SEM_temporal_task_18_S05_P01_late	terminus-2	qwen3.8-max	0.6128	1.0000	0.5964	0.5471	1.0000	0.6000		2258.0	26	913688
+SEM_temporal_task_19_S05_P02_early	terminus-2	qwen3.8-max	0.6068	1.0000	0.5992	0.5939	1.0000	0.4500		1614.4	22	589246
+SEM_temporal_task_1_S01_P01_early	terminus-2	qwen3.8-max	0.6909	1.0000	0.4355	0.7077	1.0000	0.7500		3621.1	29	1117789
+SEM_temporal_task_20_S05_P02_late	terminus-2	qwen3.8-max	0.7034	1.0000	0.6317	0.6540	1.0000	0.7500		3266.5	35	1690950
+SEM_temporal_task_21_S06_P01_early	terminus-2	qwen3.8-max	0.5958	1.0000	0.5948	0.5738	1.0000	0.4500		2639.5	34	1342323
+SEM_temporal_task_22_S06_P01_late	terminus-2	qwen3.8-max	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3616.6	20	624154
+SEM_temporal_task_23_S06_P02_early	terminus-2	qwen3.8-max	0.5706	1.0000	0.5962	0.4828	1.0000	0.5500		2203.0	29	1137106
+SEM_temporal_task_24_S06_P02_late	terminus-2	qwen3.8-max	0.1077	0.0000	0.0000	0.2154	0.0000	0.0000		3616.9	26	1080401
+SEM_temporal_task_2_S01_P01_late	terminus-2	qwen3.8-max	0.6340	1.0000	0.8124	0.5630	1.0000	0.4500		2754.4	28	1280170
+SEM_temporal_task_3_S01_P02_early	terminus-2	qwen3.8-max	0.5784	1.0000	0.4146	0.6709	1.0000	0.3000		2727.8	27	1090806
+SEM_temporal_task_4_S01_P02_late	terminus-2	qwen3.8-max	0.6545	1.0000	0.5783	0.6777	1.0000	0.5000		2371.8	36	1312656
+SEM_temporal_task_5_S02_P01_early	terminus-2	qwen3.8-max	0.6025	1.0000	0.5845	0.4712	1.0000	0.7500		2377.8	29	856214
+SEM_temporal_task_6_S02_P01_late	terminus-2	qwen3.8-max	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3617.4	22	1010738
+SEM_temporal_task_7_S02_P02_early	terminus-2	qwen3.8-max	0.6162	1.0000	0.5552	0.6302	1.0000	0.4500		2504.6	33	1521070
+SEM_temporal_task_8_S02_P02_late	terminus-2	qwen3.8-max	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3617.2	19	598570
+SEM_temporal_task_9_S03_P01_early	terminus-2	qwen3.8-max	0.6305	1.0000	0.5665	0.5343	1.0000	0.7500		2775.6	28	1321209
+average	terminus-2	qwen3.8-max	0.4410	0.6667	0.4087	0.4253	0.7083	0.3792		2978.8	29	1198215

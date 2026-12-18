@@ -1,0 +1,39 @@
+{
+  "sample_id": "g01-7",
+  "input_modalities": {
+    "ipf_x": "IPF-X_image.png",
+    "ipf_y": "IPF-Y_image.png",
+    "ipf_z": "IPF-Z_image.png"
+  },
+  "color_key_modalities": {
+    "ipf_x": "IPF-X_color_key.png",
+    "ipf_y": "IPF-Y_color_key.png",
+    "ipf_z": "IPF-Z_color_key.png"
+  },
+  "original_image_size_px": [578, 413],
+  "effective_region": {
+    "crop_box_xyxy_px": [0, 0, 578, 392],
+    "width_px": 578,
+    "height_px": 392,
+    "caption_height_px_removed": 21
+  },
+  "ebsd_grid": {
+    "width": 289,
+    "height": 196,
+    "step_x_um": 0.15,
+    "step_y_um": 0.15,
+    "pixels_per_grid_point": 2
+  },
+  "coordinate_system": {
+    "origin": "top-left",
+    "x_rightward": true,
+    "y_downward": true
+  },
+  "definitions": {
+    "valid_grain": "In current dataset=true, Border grain=no, Major [µm] != -1, with valid area, center and GOS",
+    "high": "valid grain with GOS greater than or equal to the sample P95",
+    "elevated": "valid grain with GOS greater than or equal to the sample P75",
+    "gos_interpretation": "GOS is the quantitative orientation-difference proxy; IPF color change is supporting visual evidence only"
+  },
+  "ground_truth_status": "expert_verified"
+}

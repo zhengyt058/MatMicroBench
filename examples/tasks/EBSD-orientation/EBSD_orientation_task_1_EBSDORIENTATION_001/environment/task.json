@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "task_id": "EBSD-ORIENTATION-001",
+  "sample_id": "g01-7",
+  "task_type": "static_multimodal_ebsd_grain_orientation_difference",
+  "input_modalities": [
+    "IPF-X_image.png",
+    "IPF-Y_image.png",
+    "IPF-Z_image.png",
+    "IPF-X_color_key.png",
+    "IPF-Y_color_key.png",
+    "IPF-Z_color_key.png"
+  ],
+  "metadata_file": "metadata.json",
+  "image_coordinate_system": {"origin": "top-left", "x_rightward": true, "y_downward": true},
+  "valid_grain_rule": "Use only complete, non-border grains with valid GOS and Excel Major [µm] != -1; the source Excel is hidden.",
+  "high_grain_rule": "valid grain with GOS >= the valid-grain P95 of this sample",
+  "elevated_grain_rule": "valid grain with GOS >= the valid-grain P75 of this sample",
+  "required_outputs": [
+    "high_grain_mask.png",
+    "elevated_grain_mask.png",
+    "metrics.json",
+    "calculate_metrics.py",
+    "scientific_description.json"
+  ],
+  "submission_directory": "results"
+}

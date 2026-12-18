@@ -1,0 +1,42 @@
+# Bake nvm + Node 22 + opencode-ai into the eval image so Harbor's OpenCode
+# agent can skip the per-trial GitHub/npm install (see harbor_agents/opencode.py).
+#
+# Install layout matches Harbor: /root/.nvm, `nvm alias default 22`, global
+# `opencode` on that Node. Harbor exec runs as the image USER (root here).
+#
+# Build:
+#   ./docker/build-opencode-image.sh
+
+FROM wildclawbench-ubuntu:v1.3-rg-noclaw-eval
+
+ARG NVM_VERSION=v0.40.2
+ARG NODE_MAJOR=22
+ARG OPENCODE_VERSION=latest
+
+ENV http_proxy= https_proxy= HTTP_PROXY= HTTPS_PROXY=
+ENV NVM_DIR=/root/.nvm
+
+# Default RUN shell is /bin/sh (dash); pipefail and nvm both need bash.
+SHELL ["/bin/bash", "-c"]
+
+# Harbor's nvm snippet unsets NODE_VERSION because some images export it and
+# the nvm installer would then auto-install that version instead of NODE_MAJOR.
+RUN set -euo pipefail \
+ && curl -o- "https://raw.githubusercontent.com/nvm-sh/nvm/${NVM_VERSION}/install.sh" \
+      | env -u NODE_VERSION bash \
+ && . "$NVM_DIR/nvm.sh" \
+ && nvm install "$NODE_MAJOR" \
+ && nvm alias default "$NODE_MAJOR" \
+ && npm -v \
+ && npm i -g "opencode-ai@${OPENCODE_VERSION}" \
+ && opencode --version \
+ && ln -sf "$(command -v node)" /usr/local/bin/node \
+ && ln -sf "$(command -v npm)" /usr/local/bin/npm \
+ && ln -sf "$(command -v opencode)" /usr/local/bin/opencode
+
+RUN printf '%s\n' \
+      'export NVM_DIR="$HOME/.nvm"' \
+      '[ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"' \
+      >> /root/.bashrc
+
+RUN bash -lc '. ~/.nvm/nvm.sh && command -v opencode && opencode --version && node -v'

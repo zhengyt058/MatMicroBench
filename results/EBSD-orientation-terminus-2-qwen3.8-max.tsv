@@ -1,0 +1,12 @@
+task	harness	model	overall	success	numerical	spatial	exec_code	sci_conc	cost_usd	time(s)	turn	token
+EBSD_orientation_task_10_EBSDORIENTATION_010	terminus-2	qwen3.8-max	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3614.6	33	1173927
+EBSD_orientation_task_1_EBSDORIENTATION_001	terminus-2	qwen3.8-max	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3614.7	26	917129
+EBSD_orientation_task_2_EBSDORIENTATION_002	terminus-2	qwen3.8-max	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3614.8	37	1396870
+EBSD_orientation_task_3_EBSDORIENTATION_003	terminus-2	qwen3.8-max	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3614.7	31	986692
+EBSD_orientation_task_4_EBSDORIENTATION_004	terminus-2	qwen3.8-max	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3614.4	28	918160
+EBSD_orientation_task_5_EBSDORIENTATION_005	terminus-2	qwen3.8-max	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3615.0	22	645275
+EBSD_orientation_task_6_EBSDORIENTATION_006	terminus-2	qwen3.8-max	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3614.4	23	607186
+EBSD_orientation_task_7_EBSDORIENTATION_007	terminus-2	qwen3.8-max	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3615.2	21	698291
+EBSD_orientation_task_8_EBSDORIENTATION_008	terminus-2	qwen3.8-max	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3614.2	33	1121557
+EBSD_orientation_task_9_EBSDORIENTATION_009	terminus-2	qwen3.8-max	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3614.8	26	968598
+average	terminus-2	qwen3.8-max	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3614.7	28	943368

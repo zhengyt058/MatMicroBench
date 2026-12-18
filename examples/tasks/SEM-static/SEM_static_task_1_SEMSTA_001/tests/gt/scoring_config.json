@@ -1,0 +1,16 @@
+{
+  "sample_id": "SEMSTA_001",
+  "view_type": "surface",
+  "tau_pore": 0.019,
+  "tau_crack": 0.009,
+  "tau_particle": 0.042,
+  "quantitative_formula": "5 * tau / (absolute_error + tau)",
+  "consistency_tolerance": 0.0001,
+  "mask_policy": "independent_masks_overlap_allowed",
+  "scientific_max_points": 45,
+  "scientific_judge": {
+    "default_model": "openai/gpt-5.4",
+    "temperature": 0,
+    "reference_status": "human_annotated"
+  }
+}

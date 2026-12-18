@@ -1,0 +1,18 @@
+{
+  "frames": [
+    {
+      "cycle": 36,
+      "defect_area_ratio": 0.0711199442545573,
+      "crack_area_ratio": 0.060573577880859375,
+      "pore_area_ratio": 0.010546366373697916,
+      "new_defect_area_ratio": 0.012505849202473959
+    },
+    {
+      "cycle": 45,
+      "defect_area_ratio": 0.07620557149251302,
+      "crack_area_ratio": 0.06471506754557292,
+      "pore_area_ratio": 0.011490503946940104,
+      "new_defect_area_ratio": 0.006268819173177083
+    }
+  ]
+}

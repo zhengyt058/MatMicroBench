@@ -1,0 +1,12 @@
+task	harness	model	overall	success	numerical	spatial	exec_code	sci_conc	cost_usd	time(s)	turn	token
+EBSD_shape_task_10_EBSDSHAPE_010	terminus-2	deepseek-v4-pro	0.3093	1.0000	0.1879	0.3065	1.0000	0.3143		754.1	19	428953
+EBSD_shape_task_1_EBSDSHAPE_001	terminus-2	deepseek-v4-pro	0.3474	1.0000	0.3080	0.2900	1.0000	0.3143		608.2	22	631268
+EBSD_shape_task_2_EBSDSHAPE_002	terminus-2	deepseek-v4-pro	0.3230	1.0000	0.1538	0.2879	1.0000	0.4000		537.5	21	442913
+EBSD_shape_task_3_EBSDSHAPE_003	terminus-2	deepseek-v4-pro	0.3062	1.0000	0.2334	0.2271	1.0000	0.3143		585.0	24	750646
+EBSD_shape_task_4_EBSDSHAPE_004	terminus-2	deepseek-v4-pro	0.4361	1.0000	0.3213	0.4737	1.0000	0.4286		609.7	21	520051
+EBSD_shape_task_5_EBSDSHAPE_005	terminus-2	deepseek-v4-pro	0.3879	1.0000	0.2967	0.3501	1.0000	0.4000		1664.1	33	1076940
+EBSD_shape_task_6_EBSDSHAPE_006	terminus-2	deepseek-v4-pro	0.3490	1.0000	0.2364	0.2553	1.0000	0.4143		884.8	28	921506
+EBSD_shape_task_7_EBSDSHAPE_007	terminus-2	deepseek-v4-pro	0.3773	1.0000	0.3239	0.3079	1.0000	0.3714		938.5	43	1489264
+EBSD_shape_task_8_EBSDSHAPE_008	terminus-2	deepseek-v4-pro	0.4621	1.0000	0.4081	0.4552	1.0000	0.4286		1297.7	36	1440781
+EBSD_shape_task_9_EBSDSHAPE_009	terminus-2	deepseek-v4-pro	0.3516	1.0000	0.2790	0.3083	1.0000	0.3429		773.7	27	829666
+average	terminus-2	deepseek-v4-pro	0.3650	1.0000	0.2749	0.3262	1.0000	0.3729		865.3	27	853199

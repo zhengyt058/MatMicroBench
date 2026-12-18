@@ -1,0 +1,46 @@
+{
+  "sample_id": "g01-7",
+  "annotation_status": "expert_verified",
+  "elongated_definition": "AR > 3.0 (strict)",
+  "grain_size_level": "混合",
+  "grain_size_distribution": "粗细晶混合明显",
+  "grain_shape": "混合",
+  "equivalent_diameter_mean_um": 0.47742988248130314,
+  "equivalent_diameter_median_um": 0.37846987830302403,
+  "equivalent_diameter_p95_um": 0.9869286963719311,
+  "coarse_grain_count": 107,
+  "coarse_grain_count_ratio": 0.04843820733363513,
+  "coarse_grain_area_ratio": 0.14845349904667748,
+  "mean_aspect_ratio": 2.139158623811679,
+  "elongated_grain_count_ratio": 0.1231326392032594,
+  "elongated_grain_area_ratio": 0.0997810889061507,
+  "dominant_axis_direction": [
+    120,
+    150
+  ],
+  "dominant_axis_count_ratio": 0.29379809868718876,
+  "dominant_axis_area_ratio": 0.2771405595293476,
+  "directionality_strength": "较弱",
+  "coarse_grain_regions": [
+    "上部"
+  ],
+  "elongated_grain_regions": [
+    "上部",
+    "右侧"
+  ],
+  "coarse_elongated_relation": "局部重叠",
+  "heterogeneity_level": "显著",
+  "heterogeneity_evidence": [
+    "粗晶/拉长晶粒九宫格像素分布",
+    "尺寸和面积分布指标"
+  ],
+  "description_text": "该区域晶粒尺寸总体表现为混合，等效晶粒直径 mean、median 和 P95 分别为 0.47743、0.37847 和 0.98693 μm，粗晶数量比例和面积比例分别为 0.04844 和 0.14845；晶粒尺寸分布粗细晶混合明显。平均 Aspect Ratio 为 2.13916，按 AR>3.0 判定的高长宽比晶粒数量比例和面积比例分别为 0.12313 和 0.09978，晶粒形貌总体表现为混合。晶粒主轴主要集中于[120°, 150°)，该区间内数量占比和面积占比分别为 0.29380 和 0.27714，方向性较弱。粗晶主要分布于上部，拉长晶粒主要分布于上部、右侧，二者空间上表现为局部重叠。综合晶粒尺寸、Aspect Ratio 和空间分布，该区域组织异质性为显著，该判断已经材料专家验证。",
+  "uncertain_points": [
+    "掩膜边界及空间描述已经材料专家验证"
+  ],
+  "expert_review": {
+    "required": true,
+    "reviewer": null,
+    "reviewed_at": "2026-09-10"
+  }
+}

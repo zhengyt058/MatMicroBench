@@ -1,0 +1,13 @@
+{
+  "raw_image_size": [
+    1536,
+    1103
+  ],
+  "valid_image_size": [
+    1536,
+    1024
+  ],
+  "pore_area_ratio": 0.12758255004882812,
+  "crack_area_ratio": 0.025186538696289062,
+  "particle_area_ratio": 0.041728973388671875
+}

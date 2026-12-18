@@ -1,0 +1,26 @@
+task	harness	model	overall	success	numerical	spatial	exec_code	sci_conc	cost_usd	time(s)	turn	token
+SEM_temporal_task_10_S03_P01_late	terminus-2	deepseek-v4-pro	0.6053	1.0000	0.5557	0.5883	1.0000	0.5000		828.2	51	1604909
+SEM_temporal_task_11_S03_P02_early	terminus-2	deepseek-v4-pro	0.6132	1.0000	0.5939	0.6088	1.0000	0.4500		438.9	21	417505
+SEM_temporal_task_12_S03_P02_late	terminus-2	deepseek-v4-pro	0.6077	1.0000	0.6179	0.6282	1.0000	0.3500		1319.7	54	1877955
+SEM_temporal_task_13_S04_P01_early	terminus-2	deepseek-v4-pro	0.6087	1.0000	0.5207	0.5891	1.0000	0.5500		389.6	27	442194
+SEM_temporal_task_14_S04_P01_late	terminus-2	deepseek-v4-pro	0.5960	1.0000	0.5816	0.5593	1.0000	0.5000		891.8	38	1286535
+SEM_temporal_task_15_S04_P02_early	terminus-2	deepseek-v4-pro	0.6734	1.0000	0.6571	0.6239	1.0000	0.6500		606.3	33	786477
+SEM_temporal_task_16_S04_P02_late	terminus-2	deepseek-v4-pro	0.5734	1.0000	0.5178	0.5797	1.0000	0.4000		1809.3	52	1997658
+SEM_temporal_task_17_S05_P01_early	terminus-2	deepseek-v4-pro	0.6098	1.0000	0.6101	0.6055	1.0000	0.4250		811.8	35	937561
+SEM_temporal_task_18_S05_P01_late	terminus-2	deepseek-v4-pro	0.5781	1.0000	0.6219	0.5675	1.0000	0.3500		1365.9	84	3253624
+SEM_temporal_task_19_S05_P02_early	terminus-2	deepseek-v4-pro	0.6426	1.0000	0.6584	0.7019	1.0000	0.3000		409.9	25	399436
+SEM_temporal_task_1_S01_P01_early	terminus-2	deepseek-v4-pro	0.6585	1.0000	0.4317	0.6844	1.0000	0.6500		371.8	23	367043
+SEM_temporal_task_20_S05_P02_late	terminus-2	deepseek-v4-pro	0.6482	1.0000	0.5080	0.6532	1.0000	0.6000		395.9	25	361612
+SEM_temporal_task_21_S06_P01_early	terminus-2	deepseek-v4-pro	0.5769	1.0000	0.4056	0.5916	1.0000	0.5000		453.3	28	514879
+SEM_temporal_task_22_S06_P01_late	terminus-2	deepseek-v4-pro	0.6495	1.0000	0.6981	0.5397	1.0000	0.7000		595.5	34	819914
+SEM_temporal_task_23_S06_P02_early	terminus-2	deepseek-v4-pro	0.5708	1.0000	0.4058	0.5592	1.0000	0.5500		438.4	31	658340
+SEM_temporal_task_24_S06_P02_late	terminus-2	deepseek-v4-pro	0.5734	1.0000	0.5183	0.5394	1.0000	0.5000		605.2	37	824979
+SEM_temporal_task_2_S01_P01_late	terminus-2	deepseek-v4-pro	0.6010	1.0000	0.3318	0.5892	1.0000	0.7000		434.8	29	563824
+SEM_temporal_task_3_S01_P02_early	terminus-2	deepseek-v4-pro	0.5949	1.0000	0.3355	0.7156	1.0000	0.3500		866.5	39	940536
+SEM_temporal_task_4_S01_P02_late	terminus-2	deepseek-v4-pro	0.6081	1.0000	0.3463	0.6577	1.0000	0.5500		462.8	29	524946
+SEM_temporal_task_5_S02_P01_early	terminus-2	deepseek-v4-pro	0.6027	1.0000	0.5494	0.5257	1.0000	0.6500		459.1	28	487158
+SEM_temporal_task_6_S02_P01_late	terminus-2	deepseek-v4-pro	0.5805	1.0000	0.5922	0.6440	1.0000	0.2000		1418.1	66	2734698
+SEM_temporal_task_7_S02_P02_early	terminus-2	deepseek-v4-pro	0.5270	1.0000	0.6182	0.6068	1.0000	0.0000		377.9	25	406471
+SEM_temporal_task_8_S02_P02_late	terminus-2	deepseek-v4-pro	0.5541	1.0000	0.3841	0.5545	1.0000	0.5000		509.3	35	646319
+SEM_temporal_task_9_S03_P01_early	terminus-2	deepseek-v4-pro	0.6574	1.0000	0.6102	0.6506	1.0000	0.5500		775.6	37	1105524
+average	terminus-2	deepseek-v4-pro	0.6046	1.0000	0.5279	0.6068	1.0000	0.4781		709.8	37	998337

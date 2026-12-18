@@ -1,0 +1,12 @@
+task	harness	model	overall	success	numerical	spatial	exec_code	sci_conc	cost_usd	time(s)	turn	token
+EBSD_orientation_task_10_EBSDORIENTATION_010	terminus-2	step-3.5-flash	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3613.4	12	304674
+EBSD_orientation_task_1_EBSDORIENTATION_001	terminus-2	step-3.5-flash	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3613.6	14	149453
+EBSD_orientation_task_2_EBSDORIENTATION_002	terminus-2	step-3.5-flash	0.4430	1.0000	0.4950	0.2073	0.6667	0.5143		2041.6	15	411884
+EBSD_orientation_task_3_EBSDORIENTATION_003	terminus-2	step-3.5-flash	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3613.6	16	344802
+EBSD_orientation_task_4_EBSDORIENTATION_004	terminus-2	step-3.5-flash	0.0000	0.0000	0.0000	0.0000	0.0000	0.0000		3613.8	33	1277296
+EBSD_orientation_task_5_EBSDORIENTATION_005	terminus-2	step-3.5-flash	0.2455	1.0000	0.4143	0.2519	0.6667	0.0000		1338.2	5	130503
+EBSD_orientation_task_6_EBSDORIENTATION_006	terminus-2	step-3.5-flash	0.3684	1.0000	0.4598	0.5101	0.6667	0.1286		2761.3	12	246289
+EBSD_orientation_task_7_EBSDORIENTATION_007	terminus-2	step-3.5-flash	0.3276	1.0000	0.4992	0.4703	0.6667	0.0000		1865.1	14	246831
+EBSD_orientation_task_8_EBSDORIENTATION_008	terminus-2	step-3.5-flash	0.4122	1.0000	0.4764	0.1896	0.6667	0.4571		3624.9	14	438023
+EBSD_orientation_task_9_EBSDORIENTATION_009	terminus-2	step-3.5-flash	0.5482	1.0000	0.4217	0.4193	0.6667	0.7429		1200.6	6	120004
+average	terminus-2	step-3.5-flash	0.2345	0.6000	0.2766	0.2048	0.4000	0.1843		2728.6	14	366976

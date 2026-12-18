@@ -1,0 +1,23 @@
+FROM wildclawbench-ubuntu:v1.3-rg-noclaw
+
+# Image bakes in a dead proxy; keep it cleared so later RUN/apt never uses it.
+ENV http_proxy= https_proxy= HTTP_PROXY= HTTPS_PROXY=
+
+# Non-interactive commands (healthcheck, bash -c, python3 -I) must hit eval first.
+# Interactive Agent shells still conda-init into (base) via .bashrc, so activate
+# eval after that block — including the extra PATH prepend of miniconda3/bin.
+ENV PATH="/root/miniconda3/envs/eval/bin:${PATH}"
+
+RUN echo '' >> /root/.bashrc \
+ && echo '# Default to the eval env (scientific Python stack).' >> /root/.bashrc \
+ && echo 'source /root/miniconda3/etc/profile.d/conda.sh && conda activate eval' \
+      >> /root/.bashrc
+
+RUN python3 -c "import sys, numpy, PIL, cv2, scipy, skimage, openai; assert 'envs/eval' in sys.executable, sys.executable"
+
+# Terminus-2 otherwise apt-installs these on every trial (120s timeout under parallel apt).
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends tmux asciinema \
+ && rm -rf /var/lib/apt/lists/* \
+ && tmux -V \
+ && asciinema --version

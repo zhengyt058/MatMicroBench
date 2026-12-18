@@ -1,0 +1,22 @@
+task	harness	model	overall	success	numerical	spatial	exec_code	sci_conc	cost_usd	time(s)	turn	token
+SEM_static_task_10_SEMSTA_010	terminus-2	deepseek-v4-pro	0.5276	1.0000	0.3839	0.4547	1.0000	0.5556		1171.0	53	2180740
+SEM_static_task_11_SEMSTA_011	terminus-2	deepseek-v4-pro	0.4802	1.0000	0.2373	0.3473	1.0000	0.5778		773.8	37	1112668
+SEM_static_task_12_SEMSTA_012	terminus-2	deepseek-v4-pro	0.5587	1.0000	0.3480	0.4742	1.0000	0.6222		1477.8	66	3287071
+SEM_static_task_13_SEMSTA_013	terminus-2	deepseek-v4-pro	0.4225	1.0000	0.4461	0.2594	1.0000	0.4444		1599.7	36	1180089
+SEM_static_task_14_SEMSTA_014	terminus-2	deepseek-v4-pro	0.3275	1.0000	0.1267	0.2379	1.0000	0.3556		2197.0	61	3684511
+SEM_static_task_15_SEMSTA_015	terminus-2	deepseek-v4-pro	0.4032	1.0000	0.2960	0.2388	1.0000	0.4667		1532.6	61	3108636
+SEM_static_task_16_SEMSTA_016	terminus-2	deepseek-v4-pro	0.2633	1.0000	0.2097	0.1571	1.0000	0.2444		652.4	26	790668
+SEM_static_task_17_SEMSTA_017	terminus-2	deepseek-v4-pro	0.4761	1.0000	0.2316	0.3678	1.0000	0.5556		1530.7	74	3684082
+SEM_static_task_18_SEMSTA_018	terminus-2	deepseek-v4-pro	0.3704	1.0000	0.2307	0.2298	1.0000	0.4222		625.7	30	766166
+SEM_static_task_19_SEMSTA_019	terminus-2	deepseek-v4-pro	0.4074	1.0000	0.6599	0.2681	1.0000	0.3333		819.6	36	1373107
+SEM_static_task_1_SEMSTA_001	terminus-2	deepseek-v4-pro	0.3730	1.0000	0.2310	0.2070	1.0000	0.4444		1236.9	66	3402008
+SEM_static_task_20_SEMSTA_020	terminus-2	deepseek-v4-pro	0.5028	1.0000	0.5629	0.2979	1.0000	0.5556		1270.6	54	2572642
+SEM_static_task_2_SEMSTA_002	terminus-2	deepseek-v4-pro	0.4517	1.0000	0.3523	0.3903	1.0000	0.4444		818.4	39	1490935
+SEM_static_task_3_SEMSTA_003	terminus-2	deepseek-v4-pro	0.4119	1.0000	0.2813	0.3325	1.0000	0.4222		635.5	34	1001910
+SEM_static_task_4_SEMSTA_004	terminus-2	deepseek-v4-pro	0.5634	1.0000	0.5953	0.4670	1.0000	0.5556		978.0	39	1395207
+SEM_static_task_5_SEMSTA_005	terminus-2	deepseek-v4-pro	0.6344	1.0000	0.4328	0.4529	1.0000	0.7778		1270.3	48	2132551
+SEM_static_task_6_SEMSTA_006	terminus-2	deepseek-v4-pro	0.6262	1.0000	0.4195	0.3130	1.0000	0.8667		1189.3	42	1431378
+SEM_static_task_7_SEMSTA_007	terminus-2	deepseek-v4-pro	0.4628	1.0000	0.1809	0.3809	1.0000	0.5333		740.5	35	915821
+SEM_static_task_8_SEMSTA_008	terminus-2	deepseek-v4-pro	0.5788	1.0000	0.3276	0.4535	1.0000	0.6889		2031.0	57	2828537
+SEM_static_task_9_SEMSTA_009	terminus-2	deepseek-v4-pro	0.5153	1.0000	0.2907	0.3385	1.0000	0.6444		1865.6	62	2766293
+average	terminus-2	deepseek-v4-pro	0.4679	1.0000	0.3422	0.3334	1.0000	0.5256		1220.8	48	2055251

@@ -1,0 +1,29 @@
+{
+  "sample_id": "g01-7",
+  "annotation_status": "expert_verified",
+  "orientation_difference_level": "较高",
+  "gos_distribution": "高低取向差混合明显",
+  "high_gos_count_ratio": 0.05024898143956542,
+  "high_gos_area_ratio": 0.08994774380340372,
+  "elevated_gos_count_ratio": 0.25169760072430963,
+  "elevated_gos_area_ratio": 0.2027752277381541,
+  "high_gos_regions": [
+    "上部"
+  ],
+  "high_gos_spatial_pattern": "均匀分散",
+  "ipf_color_behavior": "明显颜色梯度或变化",
+  "intragranular_orientation_change": "较明显",
+  "heterogeneity_level": "中等",
+  "heterogeneity_evidence": [
+    "高低 GOS 晶粒混合明显"
+  ],
+  "description_text": "该区域晶粒内取向展宽总体表现为较高。GOS 位于 P75 以上和 P95 以上的晶粒数量比例分别为 0.25170 和 0.05025，面积比例分别为 0.20278 和 0.08995；样本 GOS 的 P75 和 P95 阈值分别为 0.81000° 和 1.39600°，表明晶内取向差分布高低取向差混合明显。高晶内取向差晶粒主要分布于上部，空间上呈现均匀分散。IPF-X、IPF-Y 和 IPF-Z 图中可观察到晶粒内部明显颜色梯度或变化，表明晶粒内部取向变化较明显；IPF 颜色仅作为 GOS 的间接视觉证据，不能替代 Excel GOS。综合 GOS 分布及其空间特征，该区域表现出中等的晶内取向不均匀性，主要依据为高低 GOS 晶粒混合明显。上述空间判断属于基于图像和晶粒重建的科学描述，已经材料专家验证。",
+  "uncertain_points": [
+    "GOS 是基于 IPF 视觉证据的间接取向差指标。"
+  ],
+  "expert_review": {
+    "required": true,
+    "reviewer": null,
+    "reviewed_at": "2026-09-10"
+  }
+}
